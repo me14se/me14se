@@ -1,16 +1,30 @@
-## Hi there 👋
+👋 Hi, I'm Mesud Seid!
 
-<!--
-**me14se/me14se** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring Web Developer | Future Software Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about technology, creativity, and building useful digital experiences.
+
+👨‍💻 About Me
+
+- 🌱 Currently learning web development.
+- 💻 Exploring HTML, CSS, and JavaScript.
+- 🎯 Working toward becoming a professional developer.
+- 🚀 Building projects and learning every day.
+
+🛠️ My Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- Visual Studio Code
+
+🎯 My Mission
+
+To turn creative ideas into useful digital products.
+
+⭐ Thanks for visiting!
+
+Keep Learning. Keep Building. Keep Innovating. 🚀
